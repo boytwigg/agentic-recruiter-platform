@@ -1,8 +1,8 @@
-# Recruiters Hub
+# Agentic Recruiter Platform
 
 **An AI operating layer for executive search, built on Claude.**
 
-Recruiters Hub gives a search firm one place to work. It connects the firm's ATS, interview notes, calendar, team chat and live web research into a single conversation. On top of that sits a library of recruiting workflows. A recruiter asks in plain English. The hub picks the right workflow, pulls from the right systems, and returns something ready to send.
+This agentic recruiting platform gives a search firm one place to work. It connects the firm's ATS, interview notes, calendar, team chat and live web research into a single conversation. On top of that sits a library of recruiting workflows. A recruiter asks in plain English. The hub picks the right workflow, pulls from the right systems, and returns something ready to send.
 
 I designed and built it for a boutique executive search firm. It is used by recruiters, sourcers and search leads across every practice group.
 
