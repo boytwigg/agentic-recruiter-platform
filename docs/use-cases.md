@@ -2,7 +2,7 @@
 
 [← Back to overview](../README.md)
 
-## A day with Recruiters Hub
+## A day with the Agentic Recruiter Platform
 
 **8:30. Morning pipeline review.**
 "Any candidate updates I need to act on?" The hub pulls the last 48 hours of ATS activity and returns a prioritized list. One candidate flagged as a competitive risk rises to the top; another has a "do not advance" note but is still sitting in the interview stage, so it's flagged for cleanup.

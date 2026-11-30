@@ -134,4 +134,4 @@ The architecture docs show what the system is. This page shows why. Each entry c
 
 ---
 
-*Part of [Recruiters Hub](../README.md), designed and built by [BoyTwigg AI](https://github.com/boytwigg/BoyTwigg-AI).*
+*Part of [Agentic Recruiter Platform](../README.md), designed and built by [BoyTwigg AI](https://github.com/boytwigg/BoyTwigg-AI).*

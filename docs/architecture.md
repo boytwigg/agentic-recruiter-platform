@@ -4,7 +4,7 @@
 
 ## Layers
 
-Recruiters Hub is organized in four layers. Each layer has one job, which keeps workflows small and makes it easy to add new ones without touching the rest.
+The Agentic Recruiter Platform is organized in four layers. Each layer has one job, which keeps workflows small and makes it easy to add new ones without touching the rest.
 
 ```mermaid
 flowchart TB
