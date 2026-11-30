@@ -156,7 +156,7 @@ Agentic-recruiter-platform/
 
 **Built by [Alex Malebranche](https://github.com/boytwigg) at [BoyTwigg AI](https://github.com/boytwigg/BoyTwigg-AI)**
 
-Want something like this for your team? **[me@boytwigg.ai](mailto:me@boytwigg.ai)** · [boytwigg.ai](https://www.boytwigg.ai)
+Want something like this for your team? **[Book a call](https://boytwigg.youcanbook.me/)** · [me@boytwigg.ai](mailto:me@boytwigg.ai) · [boytwigg.ai](https://www.boytwigg.ai)
 
 [![Docs check](https://github.com/boytwigg/Agentic-recruiter-platform/actions/workflows/docs-check.yml/badge.svg)](https://github.com/boytwigg/Agentic-recruiter-platform/actions/workflows/docs-check.yml)
 
