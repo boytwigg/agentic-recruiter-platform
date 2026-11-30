@@ -1,6 +1,6 @@
 <div align="center">
 
-# Agentic Recruiter Platform
+# Agentic Recruiting Platform
 
 **One conversation that runs an executive search desk, built on Claude.**
 
@@ -10,7 +10,7 @@ Built for a boutique executive search firm. Used by recruiters, sourcers and sea
 
 </div>
 
-<p align="center"><img src="assets/cover.png" alt="Agentic Recruiter Platform: one conversation that runs an executive search desk" width="100%"></p>
+<p align="center"><img src="assets/cover.png" alt="Agentic Recruiting Platform: one conversation that runs an executive search desk" width="100%"></p>
 
 > A portfolio overview of the architecture, the decisions behind it, and the value it creates. Production prompts, scoring heuristics, internal templates, the firm's identity and all client and candidate data are left out on purpose.
 
