@@ -20,6 +20,7 @@ Built for a boutique executive search firm. Used by recruiters, sourcers and sea
 |---|---|
 | The nine calls that shaped the build, and their tradeoffs | [docs/decision-log.md](docs/decision-log.md) |
 | Every workflow, its inputs and its outputs | [docs/skills-catalog.md](docs/skills-catalog.md) |
+| What a skill file actually looks like | [skills/sample-tc-estimator/SKILL.md](skills/sample-tc-estimator/SKILL.md) |
 | A morning pipeline brief, with fictional data | [examples/daily-brief.md](examples/daily-brief.md) |
 | A candidate fraud screen, with fictional data | [examples/fraud-screen.md](examples/fraud-screen.md) |
 
@@ -138,6 +139,7 @@ Agentic-recruiter-platform/
 │   ├── skills-catalog.md      Every workflow, its inputs and outputs
 │   ├── design-principles.md   What makes it work day to day
 │   └── use-cases.md           A day in the life
+├── skills/                 One sample skill, written to show structure
 └── examples/               Sample outputs (fictional data)
 ```
 
